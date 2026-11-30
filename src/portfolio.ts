@@ -103,7 +103,6 @@ export const education: readonly EducationEntry[] = [
     title: 'Interdisciplinary Studies: Culture and humanity, Physics, Economy',
     organization: 'University of Wrocław',
     period: 'Oct 2026 – Jul 2029 (expected)',
-    description: 'Thesis on a low-latency signal processing pipeline for statistical arbitrage.',
     courses: [
       'Mechanic',
       'History of culture and civilisation',
