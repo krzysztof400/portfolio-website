@@ -1,126 +1,44 @@
-# portfolio-website
-static portfolio website
+# Portfolio website
 
-https://krzysztof400.github.io/portfolio-website/
+Krzysztof Zając’s portfolio, built with React, TypeScript, and Vite. The published site is at https://krzysztof400.github.io/portfolio-website/.
 
-# Portfolio Website - Vite + React + Tailwind Setup
+Use Node.js 20 or later.
 
-This is your portfolio website converted from static HTML to a modern React application using Vite and Tailwind CSS.
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (version 16 or higher)
-- npm or yarn
-
-### Installation
-
-1. **Initialize the project:**
-```bash
-npm create vite@latest portfolio-website --template react
-cd portfolio-website
-```
-
-2. **Replace the default files with the provided code files**
-
-3. **Install dependencies:**
-```bash
-npm install
-npm install -D tailwindcss@3.3.5 postcss@8.4.24 autoprefixer@10.4.14
-npm install react-router-dom
-```
-
-4. **Initialize Tailwind CSS:**
-```bash
-npx tailwindcss init -p
-```
-
-5. **Create the file structure:**
-```
-src/
-├── components/
-│   ├── Header.jsx
-│   ├── Projects.jsx
-│   ├── Skills.jsx
-│   ├── AboutMe.jsx
-│   └── Experience.jsx
-├── pages/
-│   ├── Home.jsx
-│   ├── Math.jsx
-│   ├── Philosophy.jsx
-│   ├── History.jsx
-│   └── Culture.jsx
-├── App.jsx
-├── main.jsx
-└── index.css
-```
-
-6. **Copy your assets:**
-- Create a `public/icons/` directory
-- Copy your profile picture and social media icons to `public/icons/`
-
-### Development
-
-```bash
+```sh
+npm ci
 npm run dev
-```
-
-This will start the development server at `http://localhost:5173`
-
-### Build for Production
-
-```bash
+npm run lint
 npm run build
 ```
 
-This creates a `dist` folder with optimized production files.
+Vite prints the local preview URL. The production build runs TypeScript checks before writing to `dist/`. GitHub Pages serves the site under `/portfolio-website/`.
 
-### Deploy to GitHub Pages
+Project and experience details are in `src/portfolio.ts`. To update the CV, replace `public/Krzysztof_Zajac_CV.pdf`.
 
-```bash
-npm run build
-# Copy the contents of the dist folder to your gh-pages branch
+Run `npm run deploy` to build and publish to the `gh-pages` branch.
+
+## Feed
+
+Write each post in a Markdown file such as `src/posts/first-post.md`, then add it to the array in `src/posts.ts`. Posts appear newest first.
+
+```ts
+import firstPost from './posts/first-post.md?raw'
+
+// Add this object to the posts array.
+{
+  date: '2026-11-30',
+  title: 'First post',
+  cover: { src: '/feed/first-post/cover.jpg', alt: 'Describe the cover photo' },
+  markdown: firstPost,
+}
 ```
 
-## 🎨 Key Features
+Put feed photos under `public/feed/` and refer to them with `/feed/…` paths. The optional cover appears to the right of the title. To add more photos in the body, place Markdown images where you want them.
 
-### What's New:
-- **Component-based architecture** - Modular, reusable components
-- **React Router** - Client-side routing for seamless navigation
-- **Tailwind CSS** - Utility-first CSS framework
-- **Vite** - Fast build tool with hot module replacement
-- **Responsive design** - Mobile-first approach with Tailwind breakpoints
-- **Interactive skills** - Click to expand code examples
-- **Smooth scrolling** - Better user experience
+```markdown
+## A section of the post
 
-### Improvements:
-- **Better performance** - Vite's optimized bundling
-- **Developer experience** - Hot reload, better debugging
-- **Maintainability** - Separated concerns, cleaner code structure
-- **Scalability** - Easy to add new sections or features
-- **Modern tooling** - Latest React patterns and hooks
+Write **bold text**, lists, links, blockquotes, or fenced code blocks.
 
-## 📱 Responsive Design
-
-The website is fully responsive:
-- **Desktop**: Side navigation with fixed header
-- **Mobile**: Stacked layout with mobile-optimized navigation
-
-## 🛠 Technologies Used
-
-- **React 18** - Modern React with hooks
-- **Vite** - Next generation frontend tooling
-- **Tailwind CSS** - Utility-first CSS framework
-- **React Router** - Declarative routing
-- **PostCSS** - CSS preprocessing
-
-## 📂 File Structure Explanation
-
-- `src/components/` - Reusable UI components
-- `src/pages/` - Different page views
-- `src/App.jsx` - Main application component with routing
-- `src/main.jsx` - Application entry point
-- `tailwind.config.js` - Tailwind configuration
-- `vite.config.js` - Vite configuration
-
-Your portfolio is now modernized with better maintainability, performance, and development experience!
+![Describe this photo](/feed/first-post/detail.jpg)
+```
