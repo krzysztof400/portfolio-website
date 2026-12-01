@@ -46,7 +46,7 @@ export const experience: readonly Job[] = [
   {
     title: 'Software Engineering Intern',
     organization: 'Point72',
-    period: 'Jul 2026 – Present',
+    period: 'Jul 2026 – Oct 2026',
     bullets: [
       'Added two derivative types to a real-time simulator so more than 100 portfolio managers could test capital allocations against live data.',
       'Mapped dependencies across a legacy margin engine and shipped changes while maintaining its 99.9% service objective for daily calculations.',
@@ -67,10 +67,18 @@ export const experience: readonly Job[] = [
   {
     title: 'Private Tutor',
     organization: 'Self-employed',
-    period: 'Sep 2023 – Jun 2025',
+    period: 'Sep 2023 – Present',
     bullets: [
       'Tutored students in math, physics, and history for up to 20 hours a week while studying.',
       'Advertised lessons and managed scheduling independently.',
+    ],
+  },
+  {
+    title: 'Ice cream salesperson',
+    organization: 'Lody maślice :)',
+    period: 'Jul 2023 – Aug 2023',
+    bullets: [
+      'self-explanatory',
     ],
   },
   {
