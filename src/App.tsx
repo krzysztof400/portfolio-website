@@ -162,7 +162,6 @@ function Personal() {
         <p>Outside engineering, I play chess, take part in Oxford debates, and host a <a href="https://radioluz.pl">radio show</a> where I explore philosophy, poetry and other ideas, often far form mainstream.</p>
         <p>In mathematics, I’m drawn to logic, set theory, theory of compilers and the philosophy of mathematics.</p>
         <p>Recently I started interdisciplinary studies focusing on physics, culture and humanity, economy and political science.</p>
-        <p>I’m interested in the Roman Empire, and seventeenth-century Europe. I am terryfied yet intressted by rise of anti-humanist ideas in contemporary discours, likes of Nick Land are subject of my article that i&apos;m writing with profesor Mirosław Kocur.</p>
         <p>Above all I love talking to people, listening to them, trying to understand them, I couldn&apos;t live without my community and I am always eager to get to know new buddies ;3</p>
       </div>
     </section>
